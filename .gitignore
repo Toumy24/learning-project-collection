@@ -25,3 +25,6 @@ __pycache__/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Local study materials (not published)
+/算法题/孵化基地题目/
