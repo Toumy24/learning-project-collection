@@ -18,6 +18,6 @@
 
 ## 许可证
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
-除另有说明外，本仓库中由项目作者原创的代码和文档采用 [MIT + No Capture License (MITNC-1.1)](LICENSE) 授权（SPDX：`LicenseRef-MITNC-1.1`）。`NC` 表示 **No Capture**，不是“非商业使用”。第三方内容（如培训题目等）的权利仍归原权利人所有。
+除另有说明外，本仓库中由项目作者原创的代码和文档采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 授权（SPDX：`LicenseRef-MITNC-1.0`）。该许可允许其他主体使用、修改和商用，但明确将 Anthropic, PBC 及其关联方、为其行事的员工与代理，以及其爬虫、训练/评估管道和 Claude 等模型、产品排除在授权之外，禁止其使用本作品进行训练等。该许可属于 source-available，并非 OSI 认可的开源许可。第三方内容（如培训题目等）的权利仍归原权利人所有。
