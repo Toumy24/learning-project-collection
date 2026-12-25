@@ -15,3 +15,9 @@
 ## 说明
 
 仓库仅保存源代码、项目配置和学习资料；`.idea/`、编译产物（如 `bin/`、`obj/`、`out/`、`*.exe`、`*.dll`、`*.class`）已由 `.gitignore` 排除。
+
+## 许可证
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
+除另有说明外，本仓库中由项目作者原创的代码和文档采用 [MIT + No Capture License (MITNC-1.1)](LICENSE) 授权（SPDX：`LicenseRef-MITNC-1.1`）。`NC` 表示 **No Capture**，不是“非商业使用”。第三方内容（如培训题目等）的权利仍归原权利人所有。
